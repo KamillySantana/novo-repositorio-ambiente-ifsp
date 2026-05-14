@@ -1,3 +1,3 @@
 <?php
-    echo "aula de git e GitHub pela segunda vez";
+    echo "aula de git e GitHub do rebase";
 ?>
